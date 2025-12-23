@@ -1,16 +1,16 @@
 # Algorithms and Data Structures
 
-This project contains C++ implementations of fundamental algorithms and data structures, including binary search, dynamic programming for Fibonacci numbers, coordinate compression, and vector mathematical operations.[1]
+This project contains C++ implementations of fundamental algorithms and data structures, including binary search, dynamic programming for Fibonacci numbers, coordinate compression, and vector mathematical operations.
 
 ## Features
 - Binary search on sorted arrays with random generation
 - Bottom-up and top-down dynamic programming for Fibonacci sequence with performance comparison
 - Coordinate compression using sorting and hashing
-- Vector class with basic math operations (add, subtract, multiply, divide, dot/cross product)[1]
+- Vector class with basic math operations (add, subtract, multiply, divide, dot/cross product)
 
 ## Technologies
 - C++ (STL: vector, algorithm, unordered_map, chrono)
-- Visual Studio project files (.vcxproj)[1]
+- Visual Studio project files (.vcxproj)
 
 ## Build & Run
 ```bash
