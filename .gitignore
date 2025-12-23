@@ -1,0 +1,32 @@
+# Dependencies
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Visual Studio
+*.vcxproj.user
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# Logs
+*.log
+*.tlog
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated
+notes.txt
+result.md
